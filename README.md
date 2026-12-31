@@ -2,7 +2,7 @@
 
 I am a Mechanical Engineering undergraduate at the Indian Institute of Technology (IIT) Guwahati, graduating in the class of 2028. My work sits at the intersection of low-level software engineering, artificial intelligence, and physical systems. I focus on building high-performance computational tools from the ground up.
 
-When I am not writing code or studying mathematics, you can usually find me competing on Codeforces (400+ problems solved, [solutions here](https://github.com/spandan11106/codeforces)), endlessly configuring my Hyprland setup on NixOS, or stepping away from the screen to try out new cooking recipes.
+When I am not writing code or studying mathematics, you can usually find me competing on Codeforces (400+ problems solved, endlessly configuring my Hyprland setup on NixOS, or stepping away from the screen to try out new cooking recipes.
 
 I am always open to contributions, advice, and collaborative help on my open-source projects!
 
